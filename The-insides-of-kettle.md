@@ -6,5 +6,5 @@ Kettle consists of Paper, Forge and The scripting engine. Paper and Forge are bo
 ![](https://i.imgur.com/9ErI6az.png)
 
 Scripting engine runs on GraalVM, which uses TruffleRuby, allowing to execute ruby Scripts and Packages.
-
+Here's some context on how scripts may be composed [[1]](https://hastebin.com/oteguvutov.rb),[[2]](https://hastebin.com/gadodewipa.coffeescript)
 
