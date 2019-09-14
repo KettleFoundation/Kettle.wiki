@@ -12,11 +12,16 @@
 
 ## Windows
 
+Comming Soon!
+
 ## Mac
 Please refer to Linux for the time being.
 
 ## Linux
-Run the following
+Run the following Commands:
+```sh
+echo "add linux install instructions here"
+```
 
 ## Existing Server
 
@@ -32,4 +37,10 @@ Run the following
 
 2. Get the latest Kettle.jar
 
+3. Run the kettle.jar that you just installed in place of the forge.jar
+
+4. Edit your start script accordingly to start the kettle.jar
+
 ## Cloud Hosting
+
+Please Refer to your host for help. Usually, there is an option to use a custom server jar. Delete your old server jar and rename the new kettle jar to what the old jar was called (eg. minecraft_server.jar), and start the server.
